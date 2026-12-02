@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJ | Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <form id="search-form">
+            <input type="text" id="city-input" placeholder="Search for a city..." autocomplete="off" required>
+            <button type="submit" aria-label="Search">🔍</button>
+            <button type="button" id="locate-btn" aria-label="Use my location">📍</button>
+        </form>
+
+        <p id="message" role="status"></p>
+
+        <section id="current" class="current" hidden>
+            <h1 id="city-name"></h1>
+            <p id="period" class="period"></p>
+            <div class="icon" id="icon"></div>
+            <div class="temp" id="temp"></div>
+            <div class="description" id="description"></div>
+
+            <button id="unit-toggle" class="unit" type="button">Switch to °F</button>
+
+            <div class="details">
+                <div><span>Feels like</span><b id="feels"></b></div>
+                <div><span>Humidity</span><b id="humidity"></b></div>
+                <div><span>Wind</span><b id="wind"></b></div>
+            </div>
+        </section>
+
+        <section id="forecast" class="forecast" hidden></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
